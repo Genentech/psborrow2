@@ -16,5 +16,5 @@ one of \code{borrowing_hierarchical_commensurate()}, \code{borrowing_none()}, or
 \code{borrowing_full()} should be used instead.
 }
 \description{
-Please use one of \code{borrowing_hierarchical_commensurate()}, \code{borrowing_none()}, or \code{borrowing_full()} instead.
+Please use one of \code{\link[=borrowing_hierarchical_commensurate]{borrowing_hierarchical_commensurate()}}, \code{\link[=borrowing_none]{borrowing_none()}}, or \code{\link[=borrowing_full]{borrowing_full()}} instead.
 }
