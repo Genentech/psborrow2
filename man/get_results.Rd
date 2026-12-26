@@ -13,7 +13,7 @@ get_results(object)
 \item{object}{\code{MCMCSimulationResults} object}
 }
 \value{
-data.frame with simulation results.
+A \code{data.frame} with simulation results.
 }
 \description{
 Get the results \code{data.frame} from \code{MCMCSimulationResults} objects.

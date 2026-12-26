@@ -70,7 +70,7 @@ setGeneric("show_guide", function(object) standardGeneric("show_guide"))
 #'
 #' @rdname get_results
 #'
-#' @return data.frame with simulation results.
+#' @return A `data.frame` with simulation results.
 #'
 #' @export
 #'

@@ -1,6 +1,6 @@
 #' Legacy function for specifying borrowing details
 #'
-#' Please use one of `borrowing_hierarchical_commensurate()`, `borrowing_none()`, or `borrowing_full()` instead.
+#' Please use one of [borrowing_hierarchical_commensurate()], [borrowing_none()], or [borrowing_full()] instead.
 #' @export
 #'
 #' @return
